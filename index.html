@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css">
+  <title>SafeHer - Delegacia da Mulher</title>
+
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="a_logo_for_delegacia_da_mulher_which_translates.png" alt="Logo SafeHer">
+      <h1>SafeHer</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#direitos">Direitos</a></li>
+        <li><a href="#apoio">Rede de Apoio</a></li>
+        <li><a href="#denuncia">Denúncia</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h2>Você não está sozinha</h2>
+      <p>
+        Uma plataforma de apoio, acolhimento e registro de denúncias para a Delegacia da Mulher.
+        Sua segurança e seu cuidado são prioridade.
+      </p>
+      <div class="buttons">
+        <a href="#denuncia" class="btn btn-primary">Registrar denúncia</a>
+        <button class="btn btn-secondary" onclick="mostrarAjuda()">Ajuda urgente</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="direitos">
+    <div class="container">
+      <h2 class="section-title">Seus Direitos</h2>
+      <p class="section-text">
+        Conhecer seus direitos é o primeiro passo para buscar apoio e proteção. Esta plataforma
+        foi pensada para oferecer acolhimento e facilitar o acesso à informação.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Proteção legal</h3>
+          <p>A mulher em situação de violência tem direito a proteção e atendimento especializado.</p>
+        </div>
+        <div class="card">
+          <h3>Denúncia segura</h3>
+          <p>Você pode registrar uma denúncia de forma segura e, em alguns casos, de forma anônima.</p>
+        </div>
+        <div class="card">
+          <h3>Atendimento prioritário</h3>
+          <p>Casos com maior risco podem receber prioridade por meio de triagem inteligente.</p>
+        </div>
+        <div class="card">
+          <h3>Apoio psicológico e social</h3>
+          <p>Além da delegacia, existem redes de apoio com assistência social, jurídica e psicológica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="support" id="apoio">
+    <div class="container">
+      <h2 class="section-title">Rede de Apoio</h2>
+      <p class="section-text">
+        Em situações de risco, procure ajuda imediatamente. A rede de apoio pode incluir delegacias,
+        hospitais, defensoria pública e atendimento psicológico.
+      </p>
+
+      <div class="support-list">
+        <div class="support-item">
+          <h4>Delegacia da Mulher</h4>
+          <p>Atendimento especializado para registro de ocorrência e medidas de proteção.</p>
+        </div>
+
+        <div class="support-item">
+          <h4>Disque 180</h4>
+          <p>Canal de atendimento para orientação, denúncia e encaminhamento de casos.</p>
+        </div>
+
+        <div class="support-item">
+          <h4>Polícia Militar - 190</h4>
+          <p>Em caso de emergência imediata, acione a polícia para atendimento urgente.</p>
+        </div>
+
+        <div class="support-item">
+          <h4>Apoio psicológico</h4>
+          <p>Serviços de acolhimento emocional podem ajudar na recuperação e proteção da vítima.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" id="denuncia">
+    <div class="container">
+      <h2 class="section-title">Registrar Denúncia</h2>
+      <p class="section-text">
+        Preencha o formulário abaixo. As informações são tratadas com sigilo e podem ajudar
+        no acolhimento e na priorização do atendimento.
+      </p>
+
+      <form id="formDenuncia">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+          </div>
+
+          <div class="form-group">
+            <label for="telefone">Telefone</label>
+            <input type="text" id="telefone" placeholder="(00) 00000-0000">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tipo">Tipo de violência</label>
+            <select id="tipo">
+              <option value="">Selecione</option>
+              <option>Violência física</option>
+              <option>Violência psicológica</option>
+              <option>Violência moral</option>
+              <option>Violência patrimonial</option>
+              <option>Violência sexual</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="anonima">Deseja denúncia anônima?</label>
+            <select id="anonima">
+              <option value="">Selecione</option>
+              <option>Sim</option>
+              <option>Não</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="risco">Existe risco imediato?</label>
+            <select id="risco">
+              <option value="">Selecione</option>
+              <option>Sim</option>
+              <option>Não</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="criancas">Há crianças envolvidas?</label>
+            <select id="criancas">
+              <option value="">Selecione</option>
+              <option>Sim</option>
+              <option>Não</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="local">Local da ocorrência</label>
+          <input type="text" id="local" placeholder="Digite o local da ocorrência">
+        </div>
+
+        <div class="form-group">
+          <label for="descricao">Descrição do caso</label>
+          <textarea id="descricao" placeholder="Descreva o ocorrido"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar denúncia</button>
+      </form>
+
+      <div class="alert-box" id="mensagem">
+        Denúncia registrada com sucesso. Seu protocolo foi gerado.
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>SafeHer © 2026 - Sistema de Apoio à Delegacia da Mulher</p>
+  </footer>
+
+  <a href="https://www.google.com" class="quick-exit">Saída rápida</a>
+
+  <script src="script.js"> </script>
+
+</body>
+</html>
